@@ -1,0 +1,1654 @@
+{
+  "meta": {
+    "fase": "8 — Camada de Dados para Experiências Interativas",
+    "versao": "1.0-prototipo-interno",
+    "gerado_em": "2026-12-22",
+    "escopo_autorizado": "EXCLUSIVAMENTE PROTÓTIPO INTERNO DEMONSTRATIVO (DEC-17 / DEC-30)",
+    "publicacao_uso_executivo": "BLOQUEADO (T32)",
+    "status_validacao_global": "PRELIMINAR — NÃO VALIDADO FORMALMENTE (0 itens da GA em VAL-0)",
+    "sigilo_aplicado": "Política conservadora (DEC-18) — nomes, clientes externos, auditorias, remuneração e IDs técnicos mascarados/agregados",
+    "selo_obrigatorio_ui": "PROTÓTIPO INTERNO DEMONSTRATIVO · DADOS PRELIMINARES EM VALIDAÇÃO · NÃO AUTORIZADO PARA PUBLICAÇÃO EXECUTIVA",
+    "fonte_consolidada": "BaseMestra/Fase6/base_mestra_consolidada.json",
+    "diretrizes_ux": [
+      "DEC-27: Linguagem simples na interface principal; identificadores técnicos (EV/VAL/EVD/OPP) disponíveis na camada de evidências sob demanda.",
+      "DEC-28: Destaque especial ao relacionamento entre gerências, dependências, fluxos de informação e oportunidades transversais.",
+      "DEC-29 / DEC-21: Valorizar boas práticas, processos, conhecimentos existentes e oportunidades; nunca apresentar a validação pendente como falha da GA."
+    ]
+  },
+  "modulo": "biblioteca_evidencias",
+  "filtros_disponiveis": {
+    "escopo": [
+      "GA Atendimento",
+      "Contexto comparativo (P2)",
+      "Referência operacional (P3)"
+    ],
+    "tipo_evidencia": [
+      "EV-DIR",
+      "EV-DOC",
+      "EV-EST",
+      "EV-INF",
+      "EV-PRO",
+      "EV-REU"
+    ],
+    "status_validacao": [
+      "VAL-1",
+      "VAL-2",
+      "VAL-3",
+      "VAL-N"
+    ]
+  },
+  "fontes": [
+    {
+      "id_fonte": "FNT-01",
+      "sigla": "GA-RESP",
+      "prioridade": "P0.1",
+      "formato": "xlsx",
+      "papel": "Fonte central — respostas da GA",
+      "sha256_prefixo": "A92DA963DCA3",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-02",
+      "sigla": "GA-VAL",
+      "prioridade": "P0.2",
+      "formato": "xlsx",
+      "papel": "Fonte central — validação da GA",
+      "sha256_prefixo": "6BDD9795C2C1",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-03",
+      "sigla": "MOD-F",
+      "prioridade": "P1",
+      "formato": "xlsx",
+      "papel": "Modelo original de entrevista",
+      "sha256_prefixo": "421EA2CFEC7E",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-04",
+      "sigla": "MOD-T",
+      "prioridade": "P1",
+      "formato": "xlsx",
+      "papel": "Modelo revisado de entrevista",
+      "sha256_prefixo": "7532CDFF7280",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-05",
+      "sigla": "FLX",
+      "prioridade": "P1",
+      "formato": "docx",
+      "papel": "Síntese visual de fluxos mapeados",
+      "sha256_prefixo": "146ED7D36EF2",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-06",
+      "sigla": "FUN",
+      "prioridade": "P2",
+      "formato": "xlsx",
+      "papel": "Respostas comparativas — GER Funcional SAP",
+      "sha256_prefixo": "ACEC0CC91927",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-07",
+      "sigla": "OI",
+      "prioridade": "P2",
+      "formato": "xlsx",
+      "papel": "Resultado comparativo — GER Operações Integradas SAP",
+      "sha256_prefixo": "3E1650553071",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-08",
+      "sigla": "PC",
+      "prioridade": "P2",
+      "formato": "xlsx",
+      "papel": "Resultado comparativo — GER Processos Corporativos SAP",
+      "sha256_prefixo": "8FD3CB659952",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-09",
+      "sigla": "PCOI-DOC",
+      "prioridade": "P2",
+      "formato": "docx",
+      "papel": "Síntese comparativa — sustentação SAP",
+      "sha256_prefixo": "388620BBFA0C",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-10",
+      "sigla": "OI-VAL",
+      "prioridade": "P2",
+      "formato": "xlsx",
+      "papel": "Validação comparativa — GER Operações Integradas SAP",
+      "sha256_prefixo": "19454748344E",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-2"
+    },
+    {
+      "id_fonte": "FNT-11",
+      "sigla": "PO059",
+      "prioridade": "P3",
+      "formato": "pdf",
+      "papel": "Referência operacional — diretrizes de repasse (origem PC)",
+      "sha256_prefixo": "23A99361D126",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-N"
+    },
+    {
+      "id_fonte": "FNT-12",
+      "sigla": "CHK",
+      "prioridade": "P3",
+      "formato": "xlsx",
+      "papel": "Referência operacional — checklist preenchido (origem PC)",
+      "sha256_prefixo": "9A3AFF41A178",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-N"
+    },
+    {
+      "id_fonte": "FNT-13",
+      "sigla": "GIC006",
+      "prioridade": "P3",
+      "formato": "pdf",
+      "papel": "Referência operacional — gestão de incidentes (canônico; origem PC)",
+      "sha256_prefixo": "FF3497A66CC2",
+      "alias_de": "",
+      "status_validacao_fonte": "VAL-N"
+    },
+    {
+      "id_fonte": "FNT-14",
+      "sigla": "GIC006-b",
+      "prioridade": "P3",
+      "formato": "pdf",
+      "papel": "Duplicata exata binária de FNT-13 (preservada sem exclusão)",
+      "sha256_prefixo": "FF3497A66CC2",
+      "alias_de": "FNT-13",
+      "status_validacao_fonte": "VAL-N"
+    }
+  ],
+  "evidencias": [
+    {
+      "id": "EVD-00001",
+      "apresentacao": {
+        "resumo_trecho": "GA Atendimento e Relacionamento com o Cliente",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C5)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00001",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C5",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00002",
+      "apresentacao": {
+        "resumo_trecho": "Gerente da GA",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C6)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00002",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C6",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00003",
+      "apresentacao": {
+        "resumo_trecho": "Guardiã indicada / Respondente",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C7)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00003",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C7",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00004",
+      "apresentacao": {
+        "resumo_trecho": "01/12/2026",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C8)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00004",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C8",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00005",
+      "apresentacao": {
+        "resumo_trecho": "8",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C9)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00005",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C9",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00006",
+      "apresentacao": {
+        "resumo_trecho": "GER Plataforma Técnica SAP (Projetos), GER Plataforma Técnica SAP (Sustentação), GER Projetos de Tecnologias Inovadoras, GA Projetos de Infraestrutura, GER Gestão de Projetos e Agilidade, GER Processos Corporativos SAP, GER Funcional SAP, GER Operações Integradas SAP, GA Sustentação Plataforma Não SAP, GER Segurança da Informação, Célula de Arquitetura Empresarial, GER Redes, Telecom e End User",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C10)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00006",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C10",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "cliente_externo",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00007",
+      "apresentacao": {
+        "resumo_trecho": "GER Plataforma Técnica SAP (Projetos), GER Plataforma Técnica SAP (Sustentação), Célula de Arquitetura Empresarial, GER Funcional SAP, GER Operações Integradas SAP, GA Projetos de Infraestrutura, GER Projetos de Tecnologias Inovadoras, GER Gestão de Projetos e Agilidade, GER Processos Corporativos SAP, GER Segurança da Informação, GER Redes, Telecom e End User, GA Sustentação Plataforma Não SAP, Fornecedores",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C11)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00007",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C11",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00008",
+      "apresentacao": {
+        "resumo_trecho": "Conectar estratégia, desempenho e experiência para fortalecer a atuação da AM Sistemas como habilitadora de valor para o negócio.",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C14)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00008",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C14",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00009",
+      "apresentacao": {
+        "resumo_trecho": "Processos considerando a TechLead de Relacionamento com o Cliente, Performance e Estrategia.\n-  Processos relacionados a relacionamento com o cliente \n- Estratégia e Performance da AM Sistemas\n-  Gestão Compliance AM Sistemas\n- Gestão da Qualidade ",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C15)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00009",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C15",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00010",
+      "apresentacao": {
+        "resumo_trecho": " - No escritório virtual AMS criado no Teams/sharepoint\n- Books de IGSLA, ficam disponíveis também no Service Now\n -Gestão de Anomalias e RCAs no SIG (Sistema Integrado de Gestão)\n",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C16)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00010",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C16",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00011",
+      "apresentacao": {
+        "resumo_trecho": "- Materiais estratégicos relacionados as reuniões executivas: BAR, Conselho AMS, Diretoria AMS, reunião de Sinergia entre as TIs entre outras.\n- Materiais relacionados a gestão de Valeu Plan\n- Materiais relacionados ao Programa de Produtividade AMS\n- Análise e visibilidade de Gestão contratos\n- Desenvolvimento de aplicações para gerir as informações e visibilidade dos dados, como Painel de contratos, Gestão de BodyShops, Compliance HUB, dentro outros.",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C17)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00011",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C17",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00012",
+      "apresentacao": {
+        "resumo_trecho": "Recebemos informações de todas as áreas da AM Sistemas e consolidamos as informações para apresentações estratégicas, citadas acima.",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C18)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00012",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C18",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00013",
+      "apresentacao": {
+        "resumo_trecho": "Sim, documentos de gestão de qualidade como RCAs, anomalias, documentos vencidos, pesquisa de satisfação solicitados pela ISO 9001.\nGestão de IGSLA, para os clientes de sustentação, para comprovar o atendimento dos SLAs, contratados para os serviços de sustentação\nControle SOX",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C19)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00013",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C19",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00014",
+      "apresentacao": {
+        "resumo_trecho": "Guardiã indicada / Respondente para torre techlead de relacionamento com cliente. Guardião substituto indicado como substituto",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C20)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00014",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C20",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00015",
+      "apresentacao": {
+        "resumo_trecho": "ter a base de dados disponível por área organizada de forma padronizada e em local acessível.",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (C21)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00015",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "C21",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00016",
+      "apresentacao": {
+        "resumo_trecho": "Processos relacionados a relacionamento com o cliente | Saída: Dashboards e visibilidade das informações para os clientes | Destino: Externo — Clientes externos, TI Longos, Arames, TI Planos.  E podem ter informações que são direcionadas a clientes internos, que são as próprias gerencias da AMS (pesquisa de satisfação, gestão de documentos vencidos etc) | Onde: Outro | Problema passagem: Sim",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A25:R25)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em confirmação (divergência aberta)",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00016",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A25:R25",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-3",
+        "etiqueta_sensibilidade": "cliente_externo;pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00017",
+      "apresentacao": {
+        "resumo_trecho": "Estratégia e Performance da AM Sistemas | Saída: Apresentações, web applications entre outros | Destino: Externo — Clientes internos na AMS, AM Brasil e AM Global | Onde: Outro | Problema passagem: Não",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A26:R26)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00017",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A26:R26",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "confidencial;pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00018",
+      "apresentacao": {
+        "resumo_trecho": "Gestão Compliance AM Sistemas | Saída: Dashboard com as informações compliance de toda AMS | Destino: A própria área | Onde: Outro | Problema passagem: Sim",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A27:R27)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em confirmação (divergência aberta)",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00018",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A27:R27",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-3",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00019",
+      "apresentacao": {
+        "resumo_trecho": "Gestão da Qualidade  | Saída: Dashboard e book de indicadores IGSLA | Destino: A própria área | Onde: SharePoint | Problema passagem: Sim",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A28:R28)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em confirmação (divergência aberta)",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00019",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A28:R28",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-3",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00020",
+      "apresentacao": {
+        "resumo_trecho": "1. Tempo para produzir o documento mais comum da área = 8 horas (Estimativa do gerente)",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A32:F32)",
+        "etiqueta_tipo": "Estimativa declarada (não medida)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00020",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A32:F32",
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00021",
+      "apresentacao": {
+        "resumo_trecho": "2. Tempo para encontrar uma informação = 60 minutos (Estimativa do gerente)",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A33:F33)",
+        "etiqueta_tipo": "Estimativa declarada (não medida)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00021",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A33:F33",
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00022",
+      "apresentacao": {
+        "resumo_trecho": "3. Perguntas repetidas por semana = 2 nº / semana (Estimativa do gerente)",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A34:F34)",
+        "etiqueta_tipo": "Estimativa declarada (não medida)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00022",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A34:F34",
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00023",
+      "apresentacao": {
+        "resumo_trecho": "4. Tempo até a autonomia de um novo membro = 3 semanas (Estimativa do gerente)",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A35:F35)",
+        "etiqueta_tipo": "Estimativa declarada (não medida)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00023",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A35:F35",
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00024",
+      "apresentacao": {
+        "resumo_trecho": "5. Retrabalho ou incidente por falta de documento = 3 nº / mês (Estimativa do gerente)",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A36:F36)",
+        "etiqueta_tipo": "Estimativa declarada (não medida)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00024",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A36:F36",
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00025",
+      "apresentacao": {
+        "resumo_trecho": "6. Documentos com dono definido = 100 % (Estimativa do gerente)",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A37:F37)",
+        "etiqueta_tipo": "Estimativa declarada (não medida)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00025",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A37:F37",
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00026",
+      "apresentacao": {
+        "resumo_trecho": "7. Documentos atualizados no último ano = 100 % (Estimativa do gerente)",
+        "fonte_amigavel": "GA-RESP · Guardiã indicada / Respondente · GA Atendimento e Rela (A38:F38)",
+        "etiqueta_tipo": "Estimativa declarada (não medida)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00026",
+        "id_fonte": "FNT-01",
+        "sigla_fonte": "GA-RESP",
+        "aba_secao": "Guardiã indicada / Respondente · GA Atendimento e Rela",
+        "coordenada": "A38:F38",
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00027",
+      "apresentacao": {
+        "resumo_trecho": "#1 Book de qualidade (IGSLA): SLA, incidentes, requisições, disponibilidade, capacidade, atendimento no primeiro contato, endpoints, incidentes críticos | Processo: Relacionamento | Onde: ServiceNow → Excel → Power BI; SharePoint | Origem: R, F | Existe?: Sim",
+        "fonte_amigavel": "GA-VAL · Inventário (A5:K5)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Validação parcial (com ressalva)",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00027",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A5:K5",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-1",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00028",
+      "apresentacao": {
+        "resumo_trecho": "#2 Books técnicos por serviço (telecom, cyber, cloud, service desk) | Processo: Relacionamento | Onde: Com cada gerente técnico | Origem: R | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A6:K6)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00028",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A6:K6",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00029",
+      "apresentacao": {
+        "resumo_trecho": "#3 Pautas e apresentações dos fóruns (mensais por torre, semanal de mudanças e incidentes críticos, executivos) | Processo: Relacionamento | Onde: A confirmar | Origem: R | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A7:K7)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00029",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A7:K7",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00030",
+      "apresentacao": {
+        "resumo_trecho": "#4 Atas ou registro de decisões dos fóruns | Processo: Relacionamento | Onde: A confirmar | Origem: I | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A8:K8)",
+        "etiqueta_tipo": "Hipótese analítica do WS6",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00030",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A8:K8",
+        "tipo_evidencia": "EV-INF",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00031",
+      "apresentacao": {
+        "resumo_trecho": "#5 Planilha de controle de impacto operacional | Processo: Relacionamento | Onde: A confirmar | Origem: R | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A9:K9)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00031",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A9:K9",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00032",
+      "apresentacao": {
+        "resumo_trecho": "#6 Dashboards para clientes | Processo: Relacionamento | Onde: Power BI, ServiceNow | Origem: R, F | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A10:K10)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00032",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A10:K10",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00033",
+      "apresentacao": {
+        "resumo_trecho": "#7 Pesquisa de satisfação | Processo: Relacionamento / Qualidade | Onde: Aplicação própria | Origem: F | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A11:K11)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00033",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A11:K11",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00034",
+      "apresentacao": {
+        "resumo_trecho": "#8 Materiais executivos: BAR, Conselho AMS, Diretoria AMS, Sinergia das TIs | Processo: Estratégia e performance | Onde: Escritório virtual AMS (Teams/SharePoint) | Origem: F | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A12:K12)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00034",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A12:K12",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00035",
+      "apresentacao": {
+        "resumo_trecho": "#9 Materiais de Value Plan e do Programa de Produtividade | Processo: Estratégia e performance | Onde: A confirmar | Origem: F | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A13:K13)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00035",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A13:K13",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00036",
+      "apresentacao": {
+        "resumo_trecho": "#10 Painel de contratos e portfólio de projetos (registro apenas: tratado no SAP Flow 360) | Processo: Estratégia e performance | Onde: Aplicação / cloud | Origem: R | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A14:K14)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00036",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A14:K14",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00037",
+      "apresentacao": {
+        "resumo_trecho": "#11 Relatórios de auditoria (Global Assurance, SOX, controles internos, matrizes de risco) | Processo: Compliance | Onde: PDFs → Compliance Hub | Origem: R | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A15:K15)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00037",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A15:K15",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00038",
+      "apresentacao": {
+        "resumo_trecho": "#12 Planos de ação dos findings | Processo: Compliance | Onde: A confirmar | Origem: I | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A16:K16)",
+        "etiqueta_tipo": "Hipótese analítica do WS6",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00038",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A16:K16",
+        "tipo_evidencia": "EV-INF",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00039",
+      "apresentacao": {
+        "resumo_trecho": "#13 Painel / farol de compliance | Processo: Compliance | Onde: Compliance Hub (cloud) | Origem: R | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A17:K17)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00039",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A17:K17",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00040",
+      "apresentacao": {
+        "resumo_trecho": "#14 RCAs, anomalias e reclamações, com análise de causa e plano de ação | Processo: Qualidade | Onde: SIG | Origem: R, F | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A18:K18)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00040",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A18:K18",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00041",
+      "apresentacao": {
+        "resumo_trecho": "#15 Controle de documentos vencidos | Processo: Qualidade | Onde: SIG | Origem: F | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A19:K19)",
+        "etiqueta_tipo": "Declarado pela área",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00041",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A19:K19",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00042",
+      "apresentacao": {
+        "resumo_trecho": "#16 Procedimento de gestão de documentos (ISO 9001) | Processo: Qualidade | Onde: SIG (a confirmar) | Origem: I | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A20:K20)",
+        "etiqueta_tipo": "Hipótese analítica do WS6",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00042",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A20:K20",
+        "tipo_evidencia": "EV-INF",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00043",
+      "apresentacao": {
+        "resumo_trecho": "#17 Dicionário de indicadores (definição, fórmula e fonte de cada KPI) | Processo: Transversal | Onde: Achamos que não existe | Origem: I | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A21:K21)",
+        "etiqueta_tipo": "Hipótese analítica do WS6",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00043",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A21:K21",
+        "tipo_evidencia": "EV-INF",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00044",
+      "apresentacao": {
+        "resumo_trecho": "#18 Procedimento escrito da consolidação mensal | Processo: Transversal | Onde: Achamos que não existe | Origem: I | Existe?: ",
+        "fonte_amigavel": "GA-VAL · Inventário (A22:K22)",
+        "etiqueta_tipo": "Hipótese analítica do WS6",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00044",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "A22:K22",
+        "tipo_evidencia": "EV-INF",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00045",
+      "apresentacao": {
+        "resumo_trecho": "Boa prática: Controle de documentos vencidos (ISO 9001) funcionando no SIG (Gestão da qualidade)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A4:E4)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00045",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A4:E4",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00046",
+      "apresentacao": {
+        "resumo_trecho": "Boa prática: Farol preventivo de compliance: análise 90 dias antes do vencimento; todos os findings vencidos fechados até outubro (Gestão de compliance)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A5:E5)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00046",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A5:E5",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00047",
+      "apresentacao": {
+        "resumo_trecho": "Boa prática: Compliance Hub em cloud para reduzir a consolidação de PDFs (Gestão de compliance)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A6:E6)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00047",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A6:E6",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00048",
+      "apresentacao": {
+        "resumo_trecho": "Boa prática: Modelo \"conjunto mínimo comum + extensões por cliente\", proposto pela própria área (Relacionamento com clientes)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A7:E7)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00048",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A7:E7",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00049",
+      "apresentacao": {
+        "resumo_trecho": "Ponto de atenção: Consolidação manual: pedir dados a vários gerentes, esperar e juntar (Estratégia e performance; compliance)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A8:E8)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00049",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A8:E8",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00050",
+      "apresentacao": {
+        "resumo_trecho": "Ponto de atenção: Base de dados estratégicos concentrada em pessoas (Estratégia e performance)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A9:E9)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00050",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A9:E9",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00051",
+      "apresentacao": {
+        "resumo_trecho": "Ponto de atenção: Informação espalhada em 7 ou mais fontes, sem padrão de armazenamento (Todos os processos)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A10:E10)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00051",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A10:E10",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00052",
+      "apresentacao": {
+        "resumo_trecho": "Ponto de atenção: Controle de impacto operacional numa planilha simples (Relacionamento com clientes)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A11:E11)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00052",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A11:E11",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00053",
+      "apresentacao": {
+        "resumo_trecho": "Oportunidade: Farol de validade de documentos, com a mesma lógica do farol de compliance (Transversal)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A12:E12)",
+        "etiqueta_tipo": "Proposta preliminar em análise",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00053",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A12:E12",
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00054",
+      "apresentacao": {
+        "resumo_trecho": "Oportunidade: Metadados obrigatórios (cliente, serviço, gerência) para tudo ser filtrável num lugar só (Transversal)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A13:E13)",
+        "etiqueta_tipo": "Proposta preliminar em análise",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00054",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A13:E13",
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00055",
+      "apresentacao": {
+        "resumo_trecho": "Oportunidade: Dicionário de indicadores: definição, fórmula, fonte e dono de cada KPI (Relacionamento; estratégia)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A14:E14)",
+        "etiqueta_tipo": "Proposta preliminar em análise",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00055",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A14:E14",
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00056",
+      "apresentacao": {
+        "resumo_trecho": "Oportunidade: Procedimento escrito da consolidação, para reduzir a dependência de pessoas (Estratégia e performance)",
+        "fonte_amigavel": "GA-VAL · Pontos do fluxo (A15:E15)",
+        "etiqueta_tipo": "Proposta preliminar em análise",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00056",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pontos do fluxo",
+        "coordenada": "A15:E15",
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00057",
+      "apresentacao": {
+        "resumo_trecho": "A. Documentação e conhecimento | Dono proposto: WS6, com a área | Papel WS6: Define o padrão: modelos mínimos, metadados, validade, guardião",
+        "fonte_amigavel": "GA-VAL · Escopo (A4:F4)",
+        "etiqueta_tipo": "Proposta preliminar em análise",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00057",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Escopo",
+        "coordenada": "A4:F4",
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00058",
+      "apresentacao": {
+        "resumo_trecho": "B. Indicadores e visões para clientes | Dono proposto: GA Atendimento, com Dados e Power BI e a Foundation | Papel WS6: Fornece o padrão de metadados para a informação ser filtrável",
+        "fonte_amigavel": "GA-VAL · Escopo (A5:F5)",
+        "etiqueta_tipo": "Proposta preliminar em análise",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00058",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Escopo",
+        "coordenada": "A5:F5",
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00059",
+      "apresentacao": {
+        "resumo_trecho": "C. Contratos e portfólio de projetos | Dono proposto: Projeto SAP Flow 360 | Papel WS6: Fora do WS6",
+        "fonte_amigavel": "GA-VAL · Escopo (A6:F6)",
+        "etiqueta_tipo": "Proposta preliminar em análise",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00059",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Escopo",
+        "coordenada": "A6:F6",
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00060",
+      "apresentacao": {
+        "resumo_trecho": "#1 Preencher a aba Inventário | Resp: Guardiã indicada / Respondente | Status: Aberto",
+        "fonte_amigavel": "GA-VAL · Pendências (A5:F5)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00060",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pendências",
+        "coordenada": "A5:F5",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00061",
+      "apresentacao": {
+        "resumo_trecho": "#2 Validar as abas Pontos do fluxo e Escopo | Resp: Guardiã indicada / Respondente | Status: Aberto",
+        "fonte_amigavel": "GA-VAL · Pendências (A6:F6)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00061",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pendências",
+        "coordenada": "A6:F6",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00062",
+      "apresentacao": {
+        "resumo_trecho": "#3 Enviar exemplos dos books e dashboards citados na reunião | Resp: Guardiã indicada / Respondente | Status: Aberto",
+        "fonte_amigavel": "GA-VAL · Pendências (A7:F7)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00062",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pendências",
+        "coordenada": "A7:F7",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00063",
+      "apresentacao": {
+        "resumo_trecho": "#4 Levantar os books técnicos com Gerente de Sustentação Não SAP, Gerente de Segurança da Informação e demais, usando as colunas do Inventário | Resp: Guardiã indicada / Respondente | Status: Aberto",
+        "fonte_amigavel": "GA-VAL · Pendências (A8:F8)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00063",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pendências",
+        "coordenada": "A8:F8",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00064",
+      "apresentacao": {
+        "resumo_trecho": "#5 Ajustar o fluxo com as correções e devolver a versão final | Resp: Integrante do WS6 | Status: Aberto",
+        "fonte_amigavel": "GA-VAL · Pendências (A9:F9)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00064",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pendências",
+        "coordenada": "A9:F9",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00065",
+      "apresentacao": {
+        "resumo_trecho": "#6 Alinhar com o Liderança SAP o recorte de escopo | Resp: Integrante do WS6 e Guardiã indicada / Respondente | Status: Aberto",
+        "fonte_amigavel": "GA-VAL · Pendências (A10:F10)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00065",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pendências",
+        "coordenada": "A10:F10",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00066",
+      "apresentacao": {
+        "resumo_trecho": "#7 Confirmar quem responde pelo tema contratos no SAP Flow 360 | Resp: Integrante do WS6 | Status: Aberto",
+        "fonte_amigavel": "GA-VAL · Pendências (A11:F11)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "GA Atendimento"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00066",
+        "id_fonte": "FNT-02",
+        "sigla_fonte": "GA-VAL",
+        "aba_secao": "Pendências",
+        "coordenada": "A11:F11",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "GER-02"
+      }
+    },
+    {
+      "id": "EVD-00067",
+      "apresentacao": {
+        "resumo_trecho": "Amostra de 6 documentos oficiais. Atualizados nos últimos 12 meses: PR.GPB.001 e PO.GEX.065. Vigência vencida no cabeçalho: 5 de 6 (só o PR.GPB.001 não mostra vigência). O FO.GMD.052 é de 2018. O 059 original também não é atualizado a cada demanda",
+        "fonte_amigavel": "PC · Resultado · Processos Corporati (F42)",
+        "etiqueta_tipo": "Documento oficial de referência",
+        "etiqueta_validacao": "Validação parcial (com ressalva)",
+        "escopo": "Contexto comparativo (P2)"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00067",
+        "id_fonte": "FNT-08",
+        "sigla_fonte": "PC",
+        "aba_secao": "Resultado · Processos Corporati",
+        "coordenada": "F42",
+        "tipo_evidencia": "EV-DOC",
+        "status_validacao": "VAL-1",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-05"
+      }
+    },
+    {
+      "id": "EVD-00068",
+      "apresentacao": {
+        "resumo_trecho": "Dona dos dados; GA Atendimento consolida",
+        "fonte_amigavel": "OI-VAL · Inventário (E14)",
+        "etiqueta_tipo": "Relatado em reunião (sem ata no pacote)",
+        "etiqueta_validacao": "Em validação com a área",
+        "escopo": "Contexto comparativo (P2)"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00068",
+        "id_fonte": "FNT-10",
+        "sigla_fonte": "OI-VAL",
+        "aba_secao": "Inventário",
+        "coordenada": "E14",
+        "tipo_evidencia": "EV-REU",
+        "status_validacao": "VAL-2",
+        "etiqueta_sensibilidade": "nenhuma",
+        "escopo_gerencia": "GER-04"
+      }
+    },
+    {
+      "id": "EVD-00069",
+      "apresentacao": {
+        "resumo_trecho": "PO.GEX.059 v14.0 — Vigência 2026-08-12 (vencida em 22/12/2026)",
+        "fonte_amigavel": "PO059 · Pagina_1 (p.1)",
+        "etiqueta_tipo": "Documento oficial de referência",
+        "etiqueta_validacao": "Documento de referência",
+        "escopo": "Referência operacional (P3)"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00069",
+        "id_fonte": "FNT-11",
+        "sigla_fonte": "PO059",
+        "aba_secao": "Pagina_1",
+        "coordenada": "p.1",
+        "tipo_evidencia": "EV-DOC",
+        "status_validacao": "VAL-N",
+        "etiqueta_sensibilidade": "pessoa_fisica",
+        "escopo_gerencia": "P3_Ref"
+      }
+    },
+    {
+      "id": "EVD-00070",
+      "apresentacao": {
+        "resumo_trecho": "GO.GIC.006 v8.0 — Vigência 2025-09-19 (vencida em 22/12/2026)",
+        "fonte_amigavel": "GIC006 · Pagina_1 (p.1)",
+        "etiqueta_tipo": "Documento oficial de referência",
+        "etiqueta_validacao": "Documento de referência",
+        "escopo": "Referência operacional (P3)"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00070",
+        "id_fonte": "FNT-13",
+        "sigla_fonte": "GIC006",
+        "aba_secao": "Pagina_1",
+        "coordenada": "p.1",
+        "tipo_evidencia": "EV-DOC",
+        "status_validacao": "VAL-N",
+        "etiqueta_sensibilidade": "pessoa_fisica;id_tecnico_interno",
+        "escopo_gerencia": "P3_Ref"
+      }
+    }
+  ]
+}

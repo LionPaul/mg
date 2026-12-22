@@ -1,0 +1,509 @@
+{
+  "meta": {
+    "fase": "8 — Camada de Dados para Experiências Interativas",
+    "versao": "1.0-prototipo-interno",
+    "gerado_em": "2026-12-22",
+    "escopo_autorizado": "EXCLUSIVAMENTE PROTÓTIPO INTERNO DEMONSTRATIVO (DEC-17 / DEC-30)",
+    "publicacao_uso_executivo": "BLOQUEADO (T32)",
+    "status_validacao_global": "PRELIMINAR — NÃO VALIDADO FORMALMENTE (0 itens da GA em VAL-0)",
+    "sigilo_aplicado": "Política conservadora (DEC-18) — nomes, clientes externos, auditorias, remuneração e IDs técnicos mascarados/agregados",
+    "selo_obrigatorio_ui": "PROTÓTIPO INTERNO DEMONSTRATIVO · DADOS PRELIMINARES EM VALIDAÇÃO · NÃO AUTORIZADO PARA PUBLICAÇÃO EXECUTIVA",
+    "fonte_consolidada": "BaseMestra/Fase6/base_mestra_consolidada.json",
+    "diretrizes_ux": [
+      "DEC-27: Linguagem simples na interface principal; identificadores técnicos (EV/VAL/EVD/OPP) disponíveis na camada de evidências sob demanda.",
+      "DEC-28: Destaque especial ao relacionamento entre gerências, dependências, fluxos de informação e oportunidades transversais.",
+      "DEC-29 / DEC-21: Valorizar boas práticas, processos, conhecimentos existentes e oportunidades; nunca apresentar a validação pendente como falha da GA."
+    ]
+  },
+  "modulo": "mapa_gerencias_processos",
+  "nota_destaque_dec28": "Módulo central para explorar a rede entre as 13 gerências, os 4 processos da GA, fluxos de informação declarados e oportunidades transversais — sem inventar arestas nem confirmar dependências unilaterais.",
+  "nos_gerencias": [
+    {
+      "id": "GER-01",
+      "tipo_no": "gerencia_ecossistema",
+      "apresentacao": {
+        "nome": "Célula de Arquitetura Empresarial",
+        "papel_no_mapa": "Gerência do ecossistema AMS",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A5:C5",
+        "prioridade": "Contexto",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-02",
+      "tipo_no": "gerencia_foco",
+      "apresentacao": {
+        "nome": "GA Atendimento e Relacionamento com o Cliente",
+        "papel_no_mapa": "Foco principal do estudo (hub consolidador)",
+        "ressalva": "I-12 / HIP-02: possível recorte TechLead (8 pessoas); validar abrangência"
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A6:C6",
+        "prioridade": "P0",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-03",
+      "tipo_no": "gerencia_comparativa_p2",
+      "apresentacao": {
+        "nome": "GER Funcional SAP",
+        "papel_no_mapa": "Gerência com contexto comparativo (P2)",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A7:C7",
+        "prioridade": "P2",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-04",
+      "tipo_no": "gerencia_comparativa_p2",
+      "apresentacao": {
+        "nome": "GER Operações Integradas SAP",
+        "papel_no_mapa": "Gerência com contexto comparativo (P2)",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A8:C8",
+        "prioridade": "P2",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-05",
+      "tipo_no": "gerencia_comparativa_p2",
+      "apresentacao": {
+        "nome": "GER Processos Corporativos SAP",
+        "papel_no_mapa": "Gerência com contexto comparativo (P2)",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A9:C9",
+        "prioridade": "P2",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-06",
+      "tipo_no": "gerencia_ecossistema",
+      "apresentacao": {
+        "nome": "GER Plataforma Técnica SAP (Projetos)",
+        "papel_no_mapa": "Gerência do ecossistema AMS",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A10:C10",
+        "prioridade": "Contexto",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-07",
+      "tipo_no": "gerencia_ecossistema",
+      "apresentacao": {
+        "nome": "GER Plataforma Técnica SAP (Sustentação)",
+        "papel_no_mapa": "Gerência do ecossistema AMS",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A11:C11",
+        "prioridade": "Contexto",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-08",
+      "tipo_no": "gerencia_ecossistema",
+      "apresentacao": {
+        "nome": "GER Gestão de Projetos e Agilidade",
+        "papel_no_mapa": "Gerência do ecossistema AMS",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A12:C12",
+        "prioridade": "Contexto",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-09",
+      "tipo_no": "gerencia_ecossistema",
+      "apresentacao": {
+        "nome": "GER Projetos de Tecnologias Inovadoras",
+        "papel_no_mapa": "Gerência do ecossistema AMS",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A13:C13",
+        "prioridade": "Contexto",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-10",
+      "tipo_no": "gerencia_ecossistema",
+      "apresentacao": {
+        "nome": "GA Projetos de Infraestrutura",
+        "papel_no_mapa": "Gerência do ecossistema AMS",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A14:C14",
+        "prioridade": "Contexto",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-11",
+      "tipo_no": "gerencia_ecossistema",
+      "apresentacao": {
+        "nome": "GER Segurança da Informação",
+        "papel_no_mapa": "Gerência do ecossistema AMS",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A15:C15",
+        "prioridade": "Contexto",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-12",
+      "tipo_no": "gerencia_ecossistema",
+      "apresentacao": {
+        "nome": "GER Redes, Telecom e End User",
+        "papel_no_mapa": "Gerência do ecossistema AMS",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A16:C16",
+        "prioridade": "Contexto",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "GER-13",
+      "tipo_no": "gerencia_ecossistema",
+      "apresentacao": {
+        "nome": "GA Sustentação Plataforma Não SAP",
+        "papel_no_mapa": "Gerência do ecossistema AMS",
+        "ressalva": ""
+      },
+      "camada_evidencias": {
+        "evidencia_origem": "FNT-04!Listas!A17:C17",
+        "prioridade": "Contexto",
+        "status_validacao": "VAL-2"
+      }
+    }
+  ],
+  "nos_processos_ga": [
+    {
+      "id": "PRC-GA-01",
+      "gerencia_id": "GER-02",
+      "apresentacao": {
+        "nome": "Processos relacionados a relacionamento com o cliente",
+        "o_que_faz": "Verificar as metas contratadas e consolida as informações em dashboard para visibilidade dos clientes",
+        "saidas": "Dashboards e visibilidade das informações para os clientes",
+        "frequencia": "Mensal",
+        "nivel_acesso": "Público na AMS",
+        "tem_ponto_atencao_passagem": true,
+        "etiqueta_status": "Em confirmação (divergência aberta)"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00016",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-3",
+        "ressalva_tecnica": "I-12/HIP-02 recorte TechLead; D-01/I-08/I-10"
+      }
+    },
+    {
+      "id": "PRC-GA-02",
+      "gerencia_id": "GER-02",
+      "apresentacao": {
+        "nome": "Estratégia e Performance da AM Sistemas",
+        "o_que_faz": "Mobilizar as equipes para consolidar informações estratégicas para reportes e visibilidade executiva de dados da AM Sistemas",
+        "saidas": "Apresentações, web applications entre outros",
+        "frequencia": "Mensal",
+        "nivel_acesso": "Confidencial",
+        "tem_ponto_atencao_passagem": false,
+        "etiqueta_status": "Em validação com a área"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00017",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "ressalva_tecnica": "I-12/HIP-02 recorte TechLead; I-04/I-08/I-09/I-01"
+      }
+    },
+    {
+      "id": "PRC-GA-03",
+      "gerencia_id": "GER-02",
+      "apresentacao": {
+        "nome": "Gestão Compliance AM Sistemas",
+        "o_que_faz": "Analise itens compliance de responsabilidade das gerencias da AM Sistemas e fazer a gestão da informações e entregas com as áreas executoras apoiando e dando direcionamento e visibilidade dos itens",
+        "saidas": "Dashboard com as informações compliance de toda AMS",
+        "frequencia": "Semanal",
+        "nivel_acesso": "Público na AMS",
+        "tem_ponto_atencao_passagem": true,
+        "etiqueta_status": "Em confirmação (divergência aberta)"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00018",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-3",
+        "ressalva_tecnica": "I-12/HIP-02 recorte TechLead; I-06/I-08/I-09/I-10"
+      }
+    },
+    {
+      "id": "PRC-GA-04",
+      "gerencia_id": "GER-02",
+      "apresentacao": {
+        "nome": "Gestão da Qualidade",
+        "o_que_faz": "Gestão da informação relacionadas a RCAs, Anomalias, documentos vencidos, reclamação de clientes, pesquisa de satisfação",
+        "saidas": "Dashboard e book de indicadores IGSLA",
+        "frequencia": "Mensal",
+        "nivel_acesso": "Público na AMS",
+        "tem_ponto_atencao_passagem": true,
+        "etiqueta_status": "Em confirmação (divergência aberta)"
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00019",
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-3",
+        "ressalva_tecnica": "I-12/HIP-02 recorte TechLead; I-06/D-01/I-10/L28 vazia"
+      }
+    }
+  ],
+  "arestas_fluxo": [
+    {
+      "id": "REL-001",
+      "apresentacao": {
+        "origem": "Todas as 12 demais gerências AMS (declaração genérica — I-13)",
+        "destino": "GER-02 (GA Atendimento)",
+        "fluxo": "Informações para consolidação (Relacionamento, Estratégia, Compliance, Qualidade)",
+        "confirmada_pelas_duas_areas": false,
+        "tipo_vinculo": "Fluxo declarado preliminar"
+      },
+      "camada_evidencias": {
+        "fonte_declaracao": "FNT-01!C11,C18,C25:C28",
+        "tipo_evidencia": "EV-DIR",
+        "confirmada_duas_pontas": "Não",
+        "classe_escopo": "preliminar"
+      }
+    },
+    {
+      "id": "REL-002",
+      "apresentacao": {
+        "origem": "GER-04 (Operações Integradas SAP) / GER-05 (Processos Corporativos SAP)",
+        "destino": "GER-02 (GA Atendimento)",
+        "fluxo": "Dados de SLA no SIG para consolidação do Book de SLA",
+        "confirmada_pelas_duas_areas": false,
+        "tipo_vinculo": "Contexto comparativo (outra gerência)"
+      },
+      "camada_evidencias": {
+        "fonte_declaracao": "FNT-07!C10,F25; FNT-08!C10,F25; FNT-10!Inventário!E14",
+        "tipo_evidencia": "EV-REU",
+        "confirmada_duas_pontas": "Não",
+        "classe_escopo": "contexto_p2_interface"
+      }
+    },
+    {
+      "id": "REL-003",
+      "apresentacao": {
+        "origem": "GER-02 (GA Atendimento)",
+        "destino": "Clientes externos (agregado — DEC-18)",
+        "fluxo": "Dashboards e visibilidade de metas contratadas",
+        "confirmada_pelas_duas_areas": false,
+        "tipo_vinculo": "Fluxo declarado preliminar"
+      },
+      "camada_evidencias": {
+        "fonte_declaracao": "FNT-01!E25,F25",
+        "tipo_evidencia": "EV-DIR",
+        "confirmada_duas_pontas": "Não",
+        "classe_escopo": "preliminar"
+      }
+    },
+    {
+      "id": "REL-004",
+      "apresentacao": {
+        "origem": "GER-02 (GA Atendimento)",
+        "destino": "Clientes internos AMS / AM Brasil / AM Global",
+        "fluxo": "Apresentações estratégicas e web applications",
+        "confirmada_pelas_duas_areas": false,
+        "tipo_vinculo": "Fluxo declarado preliminar"
+      },
+      "camada_evidencias": {
+        "fonte_declaracao": "FNT-01!E26,F26",
+        "tipo_evidencia": "EV-DIR",
+        "confirmada_duas_pontas": "Não",
+        "classe_escopo": "preliminar"
+      }
+    },
+    {
+      "id": "REL-005",
+      "apresentacao": {
+        "origem": "GER-02 (GA Atendimento)",
+        "destino": "Conflito aberto I-06/D-11: 'A própria área' (F27,F28) vs 'Áreas da AMS' (G28, FLX)",
+        "fluxo": "Dashboards de Compliance e Qualidade",
+        "confirmada_pelas_duas_areas": false,
+        "tipo_vinculo": "Destino em confirmação"
+      },
+      "camada_evidencias": {
+        "fonte_declaracao": "FNT-01!F27,F28,G28; FNT-05",
+        "tipo_evidencia": "EV-DIR",
+        "confirmada_duas_pontas": "Não",
+        "classe_escopo": "conflito_VAL-3_nao_resolvido"
+      }
+    },
+    {
+      "id": "REL-006",
+      "apresentacao": {
+        "origem": "GER-02 (GA Atendimento)",
+        "destino": "Projeto SAP Flow 360",
+        "fluxo": "Painel de contratos e portfólio de projetos",
+        "confirmada_pelas_duas_areas": false,
+        "tipo_vinculo": "Interface fora de intervenção (SAP Flow 360)"
+      },
+      "camada_evidencias": {
+        "fonte_declaracao": "FNT-01!C17; FNT-02!Escopo!A6:D6",
+        "tipo_evidencia": "EV-DIR",
+        "confirmada_duas_pontas": "Não",
+        "classe_escopo": "interface_fora_intervencao"
+      }
+    }
+  ],
+  "oportunidades_transversais": [
+    {
+      "id_oportunidade": "OPP-01",
+      "apresentacao": {
+        "padronizacao_transversal": "Campos mínimos, vocabulário de locais e tipos",
+        "como_outras_areas_participam": "Indicar responsável pelos metadados e apoiar a adoção",
+        "especifica_da_ga": "Não. É declarado pela GA, mas o formulário pergunta o mesmo a todas",
+        "dados_a_coletar": "Lista de repositórios e documentos por gerência"
+      },
+      "camada_evidencias": {
+        "evidencias_contexto": "FUN!C16 (4 linhas de locais), OI!C16 (6), PC!C16 (8). Contagens por linha, não comparáveis entre si",
+        "beneficios_acompanhar": "Tempo de localização (60 min estimados na GA, 25 no FUN, ambos estimativas)",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_oportunidade": "OPP-02",
+      "apresentacao": {
+        "padronizacao_transversal": "Regra de alerta e dono da revisão",
+        "como_outras_areas_participam": "Designar quem revisa e aprovar a regra",
+        "especifica_da_ga": "A prática (controle ISO) é da GA. O problema de vigência não está comprovado para a GA",
+        "dados_a_coletar": "Data de revisão e vigência dos documentos de cada gerência"
+      },
+      "camada_evidencias": {
+        "evidencias_contexto": "PC!F42: 5 de 6 vencidas. PO059 e GIC006 com vigência vencida em 21/12/2026",
+        "beneficios_acompanhar": "% de documentos com revisão em dia (hoje: GA 100% estimado, PC 33% de amostra)",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_oportunidade": "OPP-03",
+      "apresentacao": {
+        "padronizacao_transversal": "Ficha padrão de indicador",
+        "como_outras_areas_participam": "Indicar donos de KPI",
+        "especifica_da_ga": "Não",
+        "dados_a_coletar": "KPIs e fórmulas em uso por gerência"
+      },
+      "camada_evidencias": {
+        "evidencias_contexto": "O modelo exige critério por indicador (MOD-T!4. Linha de base!C5:C11)",
+        "beneficios_acompanhar": "% de indicadores com definição e dono",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_oportunidade": "OPP-04",
+      "apresentacao": {
+        "padronizacao_transversal": "Modelo curto de procedimento de rotina",
+        "como_outras_areas_participam": "Liberar tempo do guardião",
+        "especifica_da_ga": "Não",
+        "dados_a_coletar": "Existência de procedimentos de rotinas críticas"
+      },
+      "camada_evidencias": {
+        "evidencias_contexto": "Guardião é pergunta comum. FUN!C20 responde. OI!C20 e PC!C20 ainda confirmam",
+        "beneficios_acompanhar": "Tempo de autonomia de novos membros (3 semanas na GA, 8 no FUN: estimativas)",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_oportunidade": "OPP-05",
+      "apresentacao": {
+        "padronizacao_transversal": "Formato e calendário de envio",
+        "como_outras_areas_participam": "Comprometer-se com formato e prazo",
+        "especifica_da_ga": "Parcial: o papel de consolidadora é da GA. O envio de dados é de todas as áreas",
+        "dados_a_coletar": "Quais áreas enviam o quê, em que formato, com que frequência"
+      },
+      "camada_evidencias": {
+        "evidencias_contexto": "GA-RESP!C10:C11 cita as 12 outras gerências como clientes e fornecedoras (baixo poder discriminante)",
+        "beneficios_acompanhar": "Tempo de ciclo da consolidação e número de retrabalhos",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_oportunidade": "OPP-06",
+      "apresentacao": {
+        "padronizacao_transversal": "Ficha de medição por indicador",
+        "como_outras_areas_participam": "Patrocinar a medição",
+        "especifica_da_ga": "Não",
+        "dados_a_coletar": "Fonte, período e amostra por indicador"
+      },
+      "camada_evidencias": {
+        "evidencias_contexto": "FUN: 3 de 7 \"Medido pela equipe\". PC: 2 valores com base documental. OI: nenhum valor. GA: 0 de 7 (contagens nossas)",
+        "beneficios_acompanhar": "% de indicadores medidos",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_oportunidade": "OPP-10",
+      "apresentacao": {
+        "padronizacao_transversal": "Papel formal",
+        "como_outras_areas_participam": "Aprovar o tempo reservado",
+        "especifica_da_ga": "Não",
+        "dados_a_coletar": "Nome, substituto e acordo de tempo"
+      },
+      "camada_evidencias": {
+        "evidencias_contexto": "Ver OPP-04",
+        "beneficios_acompanhar": "Existência de guardião e substituto por gerência",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_oportunidade": "OPP-11",
+      "apresentacao": {
+        "padronizacao_transversal": "Definição única de SLA",
+        "como_outras_areas_participam": "Mediar GA e sustentação",
+        "especifica_da_ga": "Não é problema da GA: é uma interface",
+        "dados_a_coletar": "Definição de SLA em cada book"
+      },
+      "camada_evidencias": {
+        "evidencias_contexto": "PC!A31:R31; OI-VAL!Inventário!E14",
+        "beneficios_acompanhar": "Divergências de definição entre books",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_oportunidade": "OPP-12",
+      "apresentacao": {
+        "padronizacao_transversal": "Local único por tipo",
+        "como_outras_areas_participam": "Definir o repositório",
+        "especifica_da_ga": "Não se sabe",
+        "dados_a_coletar": "Tipos de RCA por área e onde ficam"
+      },
+      "camada_evidencias": {
+        "evidencias_contexto": "PC!J26, R30",
+        "beneficios_acompanhar": "Tempo de consulta a RCAs",
+        "status_validacao": "VAL-2"
+      }
+    }
+  ],
+  "mencoes_ambiguas_pendentes_dec24": 7
+}

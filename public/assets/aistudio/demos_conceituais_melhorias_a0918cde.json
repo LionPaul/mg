@@ -1,0 +1,103 @@
+{
+  "meta": {
+    "fase": "8 — Camada de Dados para Experiências Interativas",
+    "versao": "1.0-prototipo-interno",
+    "gerado_em": "2026-12-22",
+    "escopo_autorizado": "EXCLUSIVAMENTE PROTÓTIPO INTERNO DEMONSTRATIVO (DEC-17 / DEC-30)",
+    "publicacao_uso_executivo": "BLOQUEADO (T32)",
+    "status_validacao_global": "PRELIMINAR — NÃO VALIDADO FORMALMENTE (0 itens da GA em VAL-0)",
+    "sigilo_aplicado": "Política conservadora (DEC-18) — nomes, clientes externos, auditorias, remuneração e IDs técnicos mascarados/agregados",
+    "selo_obrigatorio_ui": "PROTÓTIPO INTERNO DEMONSTRATIVO · DADOS PRELIMINARES EM VALIDAÇÃO · NÃO AUTORIZADO PARA PUBLICAÇÃO EXECUTIVA",
+    "fonte_consolidada": "BaseMestra/Fase6/base_mestra_consolidada.json",
+    "diretrizes_ux": [
+      "DEC-27: Linguagem simples na interface principal; identificadores técnicos (EV/VAL/EVD/OPP) disponíveis na camada de evidências sob demanda.",
+      "DEC-28: Destaque especial ao relacionamento entre gerências, dependências, fluxos de informação e oportunidades transversais.",
+      "DEC-29 / DEC-21: Valorizar boas práticas, processos, conhecimentos existentes e oportunidades; nunca apresentar a validação pendente como falha da GA."
+    ]
+  },
+  "modulo": "demos_conceituais_melhorias",
+  "aviso_conceitual": "Demonstrações exclusivamente conceituais e ilustrativas. Não pressupõem autorização ou disponibilidade de tecnologias (DEC-08 / PEN-12) e não simulam ganhos numéricos.",
+  "demonstracoes": [
+    {
+      "id_demo": "DEMO-01",
+      "oportunidade_base": "OPP-01",
+      "prontidao": "Pronta para protótipo interno",
+      "apresentacao": {
+        "titulo": "Catálogo filtrável de conhecimento com metadados mínimos",
+        "o_que_demonstra": "Como metadados simples (processo, gerência, tipo, repositório, responsável e validade) permitem encontrar informações rapidamente sem depender da memória de uma pessoa.",
+        "dados_usados": "Os 31 registros separados de documentos da GA (sem fusão) + 10 pares candidatos.",
+        "caminho_tecnologico_ilustrativo": "Estrutura compatível com SharePoint ou catálogo web interno (a verificar)."
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00015",
+          "EVD-00054"
+        ],
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_demo": "DEMO-02",
+      "oportunidade_base": "OPP-06",
+      "prontidao": "Pronta para protótipo interno",
+      "apresentacao": {
+        "titulo": "Régua visual de maturidade de medição (Estimado × Medido)",
+        "o_que_demonstra": "Como sair de estimativas declaradas para uma linha de base auditável com fonte, período e amostra, viabilizando comprovação futura de resultados.",
+        "dados_usados": "Os 7 indicadores da GA (0/7 medidos) e a estrutura de 5 métodos de cálculo.",
+        "caminho_tecnologico_ilustrativo": "Painel analítico leve (sem simulador de ROI enquanto não houver medições)."
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00020",
+          "EVD-00021",
+          "EVD-00025",
+          "EVD-00026"
+        ],
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_demo": "DEMO-03",
+      "oportunidade_base": "OPP-02",
+      "prontidao": "Condicional (regra ilustrativa; sem citar 90 dias como fato)",
+      "apresentacao": {
+        "titulo": "Conceito de farol transversal de validade documental",
+        "o_que_demonstra": "Como reaproveitar a lógica de controle de documentos vencidos já operada pela GA no SIG para alertar revisões em outras gerências.",
+        "dados_usados": "Prática declarada da GA (BP-GA-01) + contexto P2/P3 de vigências vencidas em cabeçalho.",
+        "caminho_tecnologico_ilustrativo": "Regra de alerta sobre metadado de validade (plataforma a verificar)."
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00013",
+          "EVD-00045",
+          "EVD-00053",
+          "EVD-00067"
+        ],
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id_demo": "DEMO-04",
+      "oportunidade_base": "OPP-05",
+      "prontidao": "Bloqueada para simulação quantitativa (apenas fluxo conceitual)",
+      "apresentacao": {
+        "titulo": "Fluxo padronizado de envio de dados entre gerências e GA",
+        "o_que_demonstra": "Como um calendário e formato comum de envio entre gerências reduz retrabalho de consolidação — etapa de automação condicionada a medição real (D-09).",
+        "dados_usados": "Fluxo preliminar REL-001 e REL-002 (confirmada_duas_pontas = Não).",
+        "caminho_tecnologico_ilustrativo": "Formulários estruturados ou fluxos automatizados (disponibilidade a verificar — PEN-12)."
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00012",
+          "EVD-00049",
+          "EVD-00068"
+        ],
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2"
+      }
+    }
+  ]
+}

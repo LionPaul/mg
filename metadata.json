@@ -1,0 +1,8 @@
+{
+  "name": "Mapeamento de Gerências AMS · WS6",
+  "description": "Experiência executiva interativa e protótipo interno demonstrativo do projeto WS6 (Knowledge & Documentation) da ArcelorMittal Sistemas, com estudo de caso da GA Atendimento e Relacionamento com o Cliente.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}

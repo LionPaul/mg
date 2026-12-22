@@ -1,0 +1,214 @@
+{
+  "meta": {
+    "fase": "8 — Camada de Dados para Experiências Interativas",
+    "versao": "1.0-prototipo-interno",
+    "gerado_em": "2026-12-22",
+    "escopo_autorizado": "EXCLUSIVAMENTE PROTÓTIPO INTERNO DEMONSTRATIVO (DEC-17 / DEC-30)",
+    "publicacao_uso_executivo": "BLOQUEADO (T32)",
+    "status_validacao_global": "PRELIMINAR — NÃO VALIDADO FORMALMENTE (0 itens da GA em VAL-0)",
+    "sigilo_aplicado": "Política conservadora (DEC-18) — nomes, clientes externos, auditorias, remuneração e IDs técnicos mascarados/agregados",
+    "selo_obrigatorio_ui": "PROTÓTIPO INTERNO DEMONSTRATIVO · DADOS PRELIMINARES EM VALIDAÇÃO · NÃO AUTORIZADO PARA PUBLICAÇÃO EXECUTIVA",
+    "fonte_consolidada": "BaseMestra/Fase6/base_mestra_consolidada.json",
+    "diretrizes_ux": [
+      "DEC-27: Linguagem simples na interface principal; identificadores técnicos (EV/VAL/EVD/OPP) disponíveis na camada de evidências sob demanda.",
+      "DEC-28: Destaque especial ao relacionamento entre gerências, dependências, fluxos de informação e oportunidades transversais.",
+      "DEC-29 / DEC-21: Valorizar boas práticas, processos, conhecimentos existentes e oportunidades; nunca apresentar a validação pendente como falha da GA."
+    ]
+  },
+  "modulo": "regua_indicadores",
+  "placar_ga": {
+    "total_indicadores": 7,
+    "medidos": 0,
+    "estimados": 7,
+    "pendentes_documento_referencia": 6
+  },
+  "indicadores_ga": [
+    {
+      "id": "IND-GA-01",
+      "apresentacao": {
+        "nome": "1. Tempo para produzir o documento mais comum da área",
+        "valor_estimado": "8",
+        "unidade": "horas",
+        "classificacao_regua": "Estimado (não medido)",
+        "documento_referencia": "Dashboard para os clientes",
+        "observacao": "considerado um dia de trabalho, sem pedidos de modificação",
+        "aviso_obrigatorio": "Estimativa declarada pela área — não é medição e não pode ser usada para calcular economia."
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00020",
+        "fonte_declarada": "Estimativa do gerente",
+        "medido": false,
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "IND-GA-02",
+      "apresentacao": {
+        "nome": "2. Tempo para encontrar uma informação",
+        "valor_estimado": "60",
+        "unidade": "minutos",
+        "classificacao_regua": "Estimado (não medido)",
+        "documento_referencia": "Não informado (pendente)",
+        "observacao": "Considerando a informação documentada e a busca via IA",
+        "aviso_obrigatorio": "Estimativa declarada pela área — não é medição e não pode ser usada para calcular economia."
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00021",
+        "fonte_declarada": "Estimativa do gerente",
+        "medido": false,
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "IND-GA-03",
+      "apresentacao": {
+        "nome": "3. Perguntas repetidas por semana",
+        "valor_estimado": "2",
+        "unidade": "nº / semana",
+        "classificacao_regua": "Estimado (não medido)",
+        "documento_referencia": "Não informado (pendente)",
+        "observacao": "não acontece tanto",
+        "aviso_obrigatorio": "Estimativa declarada pela área — não é medição e não pode ser usada para calcular economia."
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00022",
+        "fonte_declarada": "Estimativa do gerente",
+        "medido": false,
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "IND-GA-04",
+      "apresentacao": {
+        "nome": "4. Tempo até a autonomia de um novo membro",
+        "valor_estimado": "3",
+        "unidade": "semanas",
+        "classificacao_regua": "Estimado (não medido)",
+        "documento_referencia": "Não informado (pendente)",
+        "observacao": "Considerando case de entrada do Novo membro (1 caso)",
+        "aviso_obrigatorio": "Estimativa declarada pela área — não é medição e não pode ser usada para calcular economia."
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00023",
+        "fonte_declarada": "Estimativa do gerente",
+        "medido": false,
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "IND-GA-05",
+      "apresentacao": {
+        "nome": "5. Retrabalho ou incidente por falta de documento",
+        "valor_estimado": "3",
+        "unidade": "nº / mês",
+        "classificacao_regua": "Estimado (não medido)",
+        "documento_referencia": "Não informado (pendente)",
+        "observacao": "estimativa considerando informações atualizadas pelos \"donos\" dos documentos",
+        "aviso_obrigatorio": "Estimativa declarada pela área — não é medição e não pode ser usada para calcular economia."
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00024",
+        "fonte_declarada": "Estimativa do gerente",
+        "medido": false,
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "IND-GA-06",
+      "apresentacao": {
+        "nome": "6. Documentos com dono definido",
+        "valor_estimado": "100",
+        "unidade": "%",
+        "classificacao_regua": "Estimado (não medido)",
+        "documento_referencia": "Não informado (pendente)",
+        "observacao": "Considerando os documentos que área gera",
+        "aviso_obrigatorio": "Estimativa declarada pela área — não é medição e não pode ser usada para calcular economia."
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00025",
+        "fonte_declarada": "Estimativa do gerente",
+        "medido": false,
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "IND-GA-07",
+      "apresentacao": {
+        "nome": "7. Documentos atualizados no último ano",
+        "valor_estimado": "100",
+        "unidade": "%",
+        "classificacao_regua": "Estimado (não medido)",
+        "documento_referencia": "Não informado (pendente)",
+        "observacao": "Todos os documentos da área e dashboard são revisados de forma recorrente",
+        "aviso_obrigatorio": "Estimativa declarada pela área — não é medição e não pode ser usada para calcular economia."
+      },
+      "camada_evidencias": {
+        "id_evidencia": "EVD-00026",
+        "fonte_declarada": "Estimativa do gerente",
+        "medido": false,
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2"
+      }
+    }
+  ],
+  "estrutura_beneficios_sem_quantificacao": [
+    {
+      "beneficio": "Menos tempo para localizar informação",
+      "como_medir": "Média de minutos por busca, antes e depois, no mesmo período e critério",
+      "premissas": "Mesmo critério de \"informação documentada\"",
+      "estado_atual": "Sem medição",
+      "quantificado": false
+    },
+    {
+      "beneficio": "Menos esforço de consolidação",
+      "como_medir": "Horas por ciclo, por etapa, antes e depois",
+      "premissas": "Medir etapas e não só o total",
+      "estado_atual": "Sem medição",
+      "quantificado": false
+    },
+    {
+      "beneficio": "Menos retrabalho por documento ausente ou desatualizado",
+      "como_medir": "Contagem mensal com critério anti-duplicidade",
+      "premissas": "Critério de contagem registrado",
+      "estado_atual": "Sem medição",
+      "quantificado": false
+    },
+    {
+      "beneficio": "Entrada mais rápida de novos membros",
+      "como_medir": "Semanas até a autonomia, por caso",
+      "premissas": "Critério de autonomia registrado",
+      "estado_atual": "Sem medição",
+      "quantificado": false
+    },
+    {
+      "beneficio": "Documentos com dono e revisão em dia",
+      "como_medir": "Documentos com dono ÷ total; atualizados ÷ total",
+      "premissas": "Escopo e data de referência",
+      "estado_atual": "Sem medição",
+      "quantificado": false
+    }
+  ],
+  "contexto_comparativo_p2": [
+    {
+      "gerencia": "GER Operações Integradas SAP (P2)",
+      "situacao": "7 de 7 indicadores marcados como 'A medir'",
+      "fonte": "FNT-07!C32:C38"
+    },
+    {
+      "gerencia": "GER Processos Corporativos SAP (P2)",
+      "situacao": "5 de 7 'A medir' e 2 com base documental/inventário",
+      "fonte": "FNT-08!C36:C42"
+    },
+    {
+      "gerencia": "GER Funcional SAP (P2 — ressalva possível piloto X-05)",
+      "situacao": "3 de 7 marcados como 'Medido pela equipe' e 4 estimativas",
+      "fonte": "FNT-06!D36:D42"
+    }
+  ]
+}

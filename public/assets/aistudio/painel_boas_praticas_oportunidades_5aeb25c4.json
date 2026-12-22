@@ -1,0 +1,340 @@
+{
+  "meta": {
+    "fase": "8 — Camada de Dados para Experiências Interativas",
+    "versao": "1.0-prototipo-interno",
+    "gerado_em": "2026-12-22",
+    "escopo_autorizado": "EXCLUSIVAMENTE PROTÓTIPO INTERNO DEMONSTRATIVO (DEC-17 / DEC-30)",
+    "publicacao_uso_executivo": "BLOQUEADO (T32)",
+    "status_validacao_global": "PRELIMINAR — NÃO VALIDADO FORMALMENTE (0 itens da GA em VAL-0)",
+    "sigilo_aplicado": "Política conservadora (DEC-18) — nomes, clientes externos, auditorias, remuneração e IDs técnicos mascarados/agregados",
+    "selo_obrigatorio_ui": "PROTÓTIPO INTERNO DEMONSTRATIVO · DADOS PRELIMINARES EM VALIDAÇÃO · NÃO AUTORIZADO PARA PUBLICAÇÃO EXECUTIVA",
+    "fonte_consolidada": "BaseMestra/Fase6/base_mestra_consolidada.json",
+    "diretrizes_ux": [
+      "DEC-27: Linguagem simples na interface principal; identificadores técnicos (EV/VAL/EVD/OPP) disponíveis na camada de evidências sob demanda.",
+      "DEC-28: Destaque especial ao relacionamento entre gerências, dependências, fluxos de informação e oportunidades transversais.",
+      "DEC-29 / DEC-21: Valorizar boas práticas, processos, conhecimentos existentes e oportunidades; nunca apresentar a validação pendente como falha da GA."
+    ]
+  },
+  "modulo": "painel_boas_praticas_oportunidades",
+  "ativos_conhecimento_existentes_ga": [
+    {
+      "titulo": "Controle de documentos vencidos (ISO 9001) no SIG",
+      "evidencias": [
+        "EVD-00013",
+        "EVD-00019"
+      ]
+    },
+    {
+      "titulo": "Compliance Hub em nuvem",
+      "evidencias": [
+        "EVD-00011",
+        "EVD-00018"
+      ]
+    },
+    {
+      "titulo": "Guardião do conhecimento indicado com substituto",
+      "evidencias": [
+        "EVD-00014"
+      ]
+    },
+    {
+      "titulo": "Capacidade interna de desenvolvimento de dashboards e aplicações web",
+      "evidencias": [
+        "EVD-00011",
+        "EVD-00017"
+      ]
+    }
+  ],
+  "boas_praticas": [
+    {
+      "id": "BP-GA-01",
+      "visivel_na_vitrine_principal": true,
+      "apresentacao": {
+        "titulo": "Controle de documentos vencidos (ISO 9001) no SIG",
+        "potencial_replicacao": "Alta, se o SIG cobrir documentos de outras áreas (não verificado)",
+        "etiqueta_status": "Boa prática declarada pela área"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!C19, D28; GA-VAL!Pontos!B4",
+        "confiabilidade": "Média (EV-DIR + EV-REU)",
+        "status_executivo": "preliminar_com_ressalva",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "BP-GA-02",
+      "visivel_na_vitrine_principal": true,
+      "apresentacao": {
+        "titulo": "Compliance Hub em nuvem para reduzir a consolidação de PDFs",
+        "potencial_replicacao": "Média",
+        "etiqueta_status": "Boa prática declarada pela área"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!C17, C27; GA-VAL!Pontos!B6",
+        "confiabilidade": "Média quanto à existência. Baixa quanto ao benefício (EV-REU)",
+        "status_executivo": "preliminar_com_ressalva",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "BP-GA-03",
+      "visivel_na_vitrine_principal": true,
+      "apresentacao": {
+        "titulo": "Guardião indicado com substituto",
+        "potencial_replicacao": "Alta",
+        "etiqueta_status": "Boa prática declarada pela área"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!C20",
+        "confiabilidade": "Média (EV-DIR)",
+        "status_executivo": "preliminar_com_ressalva",
+        "status_validacao": "VAL-2"
+      }
+    },
+    {
+      "id": "BP-GA-04",
+      "visivel_na_vitrine_principal": false,
+      "apresentacao": {
+        "titulo": "Farol preventivo de compliance (90 dias)",
+        "potencial_replicacao": "Alta, se confirmado",
+        "etiqueta_status": "Em confirmação — não exibir como resultado comprovado"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-VAL!Pontos!B5",
+        "confiabilidade": "Baixa (EV-REU sem origem, ver D-05)",
+        "status_executivo": "vetado_executivo_D-05",
+        "status_validacao": "VAL-2"
+      }
+    }
+  ],
+  "oportunidades": [
+    {
+      "id": "OPP-01",
+      "eixo_codigo": "A",
+      "apresentacao": {
+        "eixo": "Governança e Acessibilidade",
+        "titulo": "Catálogo único de conhecimento com metadados mínimos (cliente, serviço, gerência, tipo, local, dono, validade)",
+        "situacao_atual": "A área declara que o problema a resolver \"amanhã\" é ter a base por área padronizada e acessível. A localização é \"Outro\" em 3 de 4 processos",
+        "beneficio_potencial": "Facilitar a localização e permitir filtro por cliente e serviço. Reduzir a dependência de quem \"sabe onde está\"",
+        "o_que_falta_confirmar": "Repositórios reais, donos e se o padrão já existe no WS6 ou na Foundation",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!C21, J25:J27; GA-VAL!Pontos!B10, B13",
+        "confiabilidade": "Média: necessidade em EV-DIR; dispersão e metadados em EV-PRO e EV-INF",
+        "viabilidade": "Média: exige vocabulário de repositórios e tipos e dono por item. Plataforma não verificada",
+        "replicabilidade": "Alta: o formulário é o mesmo em todas as áreas. Há 4 a 8 linhas de locais nas outras gerências (FUN!C16, OI!C16, PC!C16)",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-02",
+      "eixo_codigo": "A",
+      "apresentacao": {
+        "eixo": "Governança e Acessibilidade",
+        "titulo": "Farol de validade documental, reutilizando a lógica do controle ISO 9001 e do farol de compliance",
+        "situacao_atual": "Documentos com vigência vencida sem alerta transversal. Na GA o controle existe no SIG, segundo a área",
+        "beneficio_potencial": "Antecipar vencimentos e reduzir risco de uso de versão vencida",
+        "o_que_falta_confirmar": "Abrangência do controle no SIG, regra de alerta e evidência do farol",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!C19, D28, N28; GA-VAL!Pontos!B4, B5, B12. Contexto P2/P3: PC!F42, PO059 p.1, GIC006 p.1",
+        "confiabilidade": "Média para a prática ISO (EV-DIR). Baixa para o \"farol de 90 dias\" (EV-REU)",
+        "viabilidade": "Média: exige data de revisão e dono por documento. Estender além do escopo ISO é decisão a tomar",
+        "replicabilidade": "Alta: na PC, 5 de 6 documentos oficiais da amostra têm vigência vencida no cabeçalho (PC!F42). PO059 (vigência 12/08/2026) e GIC006 (19/09/2025) também. Vigência vencida não prova uso indevido",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-03",
+      "eixo_codigo": "C",
+      "apresentacao": {
+        "eixo": "Rastreabilidade e Medição",
+        "titulo": "Dicionário de indicadores (definição, fórmula, fonte, dono)",
+        "situacao_atual": "O book IGSLA e os 7 indicadores não têm definição registrada. A inexistência do dicionário é presumida",
+        "beneficio_potencial": "Comparabilidade entre áreas e menos risco de interpretações diferentes",
+        "o_que_falta_confirmar": "Se existe, onde, e a lista de KPIs e seus donos",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-VAL!Inventário!B21, D21; Pontos!B14; GA-RESP!A32:F38; MOD-T!4. Linha de base!C5:C11",
+        "confiabilidade": "Baixa para a inexistência (EV-INF). Média para a necessidade metodológica",
+        "viabilidade": "Alta: baixo custo. Depende da lista de KPIs do book",
+        "replicabilidade": "Alta: o próprio modelo exige critério por indicador",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-04",
+      "eixo_codigo": "B",
+      "apresentacao": {
+        "eixo": "Padronização da Consolidação",
+        "titulo": "Procedimento escrito da consolidação mensal e menor dependência de pessoas",
+        "situacao_atual": "A base estratégica fica como \"conhecimento pessoal\". A consolidação mobiliza várias equipes",
+        "beneficio_potencial": "Continuidade em ausências. Menor tempo de entrada de novos membros (estimativa atual: 3 semanas, 1 caso)",
+        "o_que_falta_confirmar": "Confirmar que não existe procedimento. Mapear as etapas e quem as executa",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!R26, D26, C20; GA-VAL!Inventário!B22, Pontos!B9, B15",
+        "confiabilidade": "Média para o risco (EV-DIR). Baixa para a ausência do procedimento (EV-INF)",
+        "viabilidade": "Alta: depende só de tempo da equipe",
+        "replicabilidade": "Alta: o guardião é pergunta da pré-entrevista em todas as áreas",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-05",
+      "eixo_codigo": "B",
+      "apresentacao": {
+        "eixo": "Padronização da Consolidação",
+        "titulo": "Padronizar como as gerências enviam dados à GA, com potencial de automação parcial",
+        "situacao_atual": "A GA recebe de todas as áreas e consolida. Esforço estimado de 8 h por dashboard. \"Pedir, esperar e juntar\" (REU)",
+        "beneficio_potencial": "Menos retrabalho e menor tempo de ciclo, a medir",
+        "o_que_falta_confirmar": "Medir o tempo por etapa, confirmar etapas manuais, verificar automações existentes",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!C18, D25, D26, F32; GA-VAL!Pontos!B8; FLX (imagem 1)",
+        "confiabilidade": "Média: consolidação em EV-DIR. Manualidade e esforço em EV-REU e EV-EST",
+        "viabilidade": "Média: exige mapear etapas, formato de entrada e donos. Tecnologias candidatas não verificadas",
+        "replicabilidade": "Média a alta: toda gerência fornecedora da GA seria afetada. O Compliance Hub é exemplo de redução de PDFs (REU, GA-VAL!Pontos!B6)",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-06",
+      "eixo_codigo": "C",
+      "apresentacao": {
+        "eixo": "Rastreabilidade e Medição",
+        "titulo": "Linha de base com medição e fonte (converter estimativas em números rastreáveis)",
+        "situacao_atual": "Os 7 indicadores são estimativas. O \"qual documento\" está vazio em 6 deles",
+        "beneficio_potencial": "Permite demonstrar ganhos futuros com credibilidade. Não exige tecnologia nova",
+        "o_que_falta_confirmar": "Fonte, período e amostra de cada indicador",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!D32:D38, E33:E38; MOD-T!4. Linha de base!A2, B13. Contexto: OI!D36:D40, PC!C41:D42",
+        "confiabilidade": "Alta: fato calculado (0 de 7 medidos)",
+        "viabilidade": "Alta a Média: precisa definir fonte, período e amostra. Há esforço de coleta",
+        "replicabilidade": "Alta: o OI propõe base em sistema (repasses reprovados). O PC tem 2 valores com base documental",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-07",
+      "eixo_codigo": "Outro",
+      "apresentacao": {
+        "eixo": "Iniciativas a Verificar",
+        "titulo": "Evolução do Power BI para aplicação web com visão por cliente e serviço",
+        "situacao_atual": "Visão filtrável para clientes",
+        "beneficio_potencial": "Não avaliável: iniciativa possivelmente existente",
+        "o_que_falta_confirmar": "Situação atual, dono e escopo",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-VAL!Escopo!A5:D5",
+        "confiabilidade": "Baixa: só EV-REU, sem status",
+        "viabilidade": "Não propor antes de verificar a situação",
+        "replicabilidade": "Média",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-08",
+      "eixo_codigo": "Outro",
+      "apresentacao": {
+        "eixo": "Iniciativas a Verificar",
+        "titulo": "Modelo \"conjunto mínimo comum + extensões por cliente\"",
+        "situacao_atual": "Clientes com padrões próprios",
+        "beneficio_potencial": "Padronizar o mínimo sem perder especificidades",
+        "o_que_falta_confirmar": "Origem e alcance da proposta",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-VAL!Pontos!B7. Contexto: PC!R32, PCOI-DOC tabela 2 (oportunidade de campos mínimos)",
+        "confiabilidade": "Baixa a média: EV-REU, proposto pela área. A convergência com a PC também vem de reunião",
+        "viabilidade": "Média: depende de definir o mínimo",
+        "replicabilidade": "Alta: a PC propõe ideia semelhante, de origem independente",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-09",
+      "eixo_codigo": "B",
+      "apresentacao": {
+        "eixo": "Padronização da Consolidação",
+        "titulo": "Registro estruturado do impacto operacional",
+        "situacao_atual": "Controle em \"planilha simples\"",
+        "beneficio_potencial": "Melhor rastreabilidade do impacto. Não quantificável hoje",
+        "o_que_falta_confirmar": "Existência, formato e uso da planilha",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-VAL!Inventário!B9, Pontos!B11",
+        "confiabilidade": "Baixa: só EV-REU, sem amostra",
+        "viabilidade": "Desconhecida",
+        "replicabilidade": "Baixa a média",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-10",
+      "eixo_codigo": "A",
+      "apresentacao": {
+        "eixo": "Governança e Acessibilidade",
+        "titulo": "Guardião do conhecimento com substituto formalizado (prática já indicada pela GA)",
+        "situacao_atual": "Dependência de pessoas",
+        "beneficio_potencial": "Continuidade e ponto focal definido",
+        "o_que_falta_confirmar": "Acordo do gestor sobre o tempo de cerca de 10%",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!C20, R26",
+        "confiabilidade": "Média: EV-DIR",
+        "viabilidade": "Alta: já indicado, falta formalizar",
+        "replicabilidade": "Alta: o FUN lista guardiões. OI e PC ainda confirmam (origem P2)",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-11",
+      "eixo_codigo": "B",
+      "apresentacao": {
+        "eixo": "Padronização da Consolidação",
+        "titulo": "Conciliar o book IGSLA com os books mensais por cliente da sustentação",
+        "situacao_atual": "Possível sobreposição de esforço e de definições de SLA",
+        "beneficio_potencial": "Evitar retrabalho e alinhar definições",
+        "o_que_falta_confirmar": "Se há sobreposição real",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!C16, C19. Contexto: PC!A31:R31, OI!F25, OI-VAL!Inventário!E14",
+        "confiabilidade": "Baixa: EV-HIP",
+        "viabilidade": "Baixa a média: exige acordo entre GA e sustentação. Depende da OPP-03",
+        "replicabilidade": "Alta por natureza: é interface entre áreas",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    },
+    {
+      "id": "OPP-12",
+      "eixo_codigo": "A",
+      "apresentacao": {
+        "eixo": "Governança e Acessibilidade",
+        "titulo": "Localização consistente de RCAs e anomalias",
+        "situacao_atual": "RCA e anomalia em locais distintos (SIG, ServiceNow, e-mail)",
+        "beneficio_potencial": "Facilitar consulta e auditoria",
+        "o_que_falta_confirmar": "Que tipos de RCA cada área controla",
+        "etiqueta_status": "Proposta preliminar (não aprovada)"
+      },
+      "camada_evidencias": {
+        "evidencia": "GA-RESP!C16. Contexto: PC!J26, R30",
+        "confiabilidade": "Baixa: EV-HIP. Pode ser coexistência (X-01)",
+        "viabilidade": "Média",
+        "replicabilidade": "Média",
+        "intervencao_contratos_portfolio": "Não"
+      }
+    }
+  ]
+}

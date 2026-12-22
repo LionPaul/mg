@@ -1,0 +1,253 @@
+{
+  "meta": {
+    "fase": "8 — Camada de Dados para Experiências Interativas",
+    "versao": "1.0-prototipo-interno",
+    "gerado_em": "2026-12-22",
+    "escopo_autorizado": "EXCLUSIVAMENTE PROTÓTIPO INTERNO DEMONSTRATIVO (DEC-17 / DEC-30)",
+    "publicacao_uso_executivo": "BLOQUEADO (T32)",
+    "status_validacao_global": "PRELIMINAR — NÃO VALIDADO FORMALMENTE (0 itens da GA em VAL-0)",
+    "sigilo_aplicado": "Política conservadora (DEC-18) — nomes, clientes externos, auditorias, remuneração e IDs técnicos mascarados/agregados",
+    "selo_obrigatorio_ui": "PROTÓTIPO INTERNO DEMONSTRATIVO · DADOS PRELIMINARES EM VALIDAÇÃO · NÃO AUTORIZADO PARA PUBLICAÇÃO EXECUTIVA",
+    "fonte_consolidada": "BaseMestra/Fase6/base_mestra_consolidada.json",
+    "diretrizes_ux": [
+      "DEC-27: Linguagem simples na interface principal; identificadores técnicos (EV/VAL/EVD/OPP) disponíveis na camada de evidências sob demanda.",
+      "DEC-28: Destaque especial ao relacionamento entre gerências, dependências, fluxos de informação e oportunidades transversais.",
+      "DEC-29 / DEC-21: Valorizar boas práticas, processos, conhecimentos existentes e oportunidades; nunca apresentar a validação pendente como falha da GA."
+    ]
+  },
+  "modulo": "apresentacao_7_blocos",
+  "blocos": [
+    {
+      "ordem": 1,
+      "slug": "por-que-mapear",
+      "proposito": "B (Contexto WS6)",
+      "apresentacao": {
+        "titulo": "Por que mapear o conhecimento na AMS",
+        "subtitulo": "Transformar informação dispersa em clareza operacional e continuidade",
+        "resumo": "O projeto WS6 (Knowledge & Documentation) mapeia o que cada gerência produz, recebe e precisa localizar para construir um padrão simples, acessível e mensurável de documentação na AMS.",
+        "destaques": [
+          "Dá visibilidade às dependências reais entre as 13 gerências da AMS.",
+          "Identifica e multiplica boas práticas que já funcionam dentro de casa.",
+          "Cria base mensurável antes de qualquer investimento em ferramentas."
+        ],
+        "etiqueta_status": "Propósito do projeto WS6"
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [],
+        "fontes": [
+          "FNT-03!Instruções!C4",
+          "FNT-04!Instruções!C4"
+        ],
+        "tipo_evidencia": "EV-DOC",
+        "status_validacao": "VAL-N",
+        "regra_editorial": "Não abrir generalizando problemas não comprovados para toda a AMS (R7)."
+      }
+    },
+    {
+      "ordem": 2,
+      "slug": "como-o-ws6-mapeia",
+      "proposito": "B (Metodologia)",
+      "apresentacao": {
+        "titulo": "Como o WS6 mapeia com rigor e transparência",
+        "subtitulo": "Coleta estruturada, validação com a área e medição do ponto de partida",
+        "resumo": "O mapeamento combina um levantamento inicial enxuto com uma etapa de validação junto à própria área, separando com clareza o que foi declarado, o que é estimativa e o que já foi confirmado.",
+        "destaques": [
+          "Ciclo leve: pré-entrevista (~15 min), entrevista (60 min) e validação assistida.",
+          "O modelo evoluiu a partir da prática: a versão revisada já inclui campo específico para detalhar problemas na passagem entre áreas.",
+          "Separar declaração, estimativa e validação protege decisões executivas."
+        ],
+        "etiqueta_status": "Metodologia documentada"
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00027",
+          "EVD-00060"
+        ],
+        "fontes": [
+          "FNT-03",
+          "FNT-04",
+          "FNT-02!Como responder"
+        ],
+        "tipo_evidencia": "EV-DOC",
+        "status_validacao": "VAL-N",
+        "regra_editorial": "Destacar a evolução MOD-F → MOD-T como aprendizado do projeto."
+      }
+    },
+    {
+      "ordem": 3,
+      "slug": "estudo-de-caso-ga",
+      "proposito": "A (Núcleo — GA Atendimento)",
+      "apresentacao": {
+        "titulo": "Estudo de caso: GA Atendimento e Relacionamento com o Cliente",
+        "subtitulo": "Um elo transversal que conecta estratégia, desempenho e experiência do cliente",
+        "resumo": "A GA Atendimento consolida informações de todas as demais gerências da AMS em quatro grandes processos — Relacionamento com o Cliente, Estratégia e Performance, Gestão de Compliance e Gestão da Qualidade — para entregar visibilidade a clientes externos, gerências internas e liderança.",
+        "destaques": [
+          "Equipe declarada de 8 pessoas atuando em 4 processos transversais.",
+          "Recebe insumos de toda a AMS e devolve dashboards, books de indicadores e reportes executivos.",
+          "Contratos e portfólio (SAP Flow 360) figuram apenas como interface mapeada, fora de intervenção do WS6."
+        ],
+        "etiqueta_status": "Declarado pela área · Em validação"
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00005",
+          "EVD-00008",
+          "EVD-00012",
+          "EVD-00016",
+          "EVD-00017",
+          "EVD-00018",
+          "EVD-00019",
+          "EVD-00059"
+        ],
+        "fontes": [
+          "FNT-01",
+          "FNT-02"
+        ],
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "ressalvas": [
+          "I-12/HIP-02: confirmar se abrange toda a GA ou apenas a TechLead",
+          "DEC-20: contratos/portfólio apenas interface"
+        ]
+      }
+    },
+    {
+      "ordem": 4,
+      "slug": "ativos-e-lacunas",
+      "proposito": "A (Núcleo — Ativos primeiro)",
+      "apresentacao": {
+        "titulo": "Ativos já existentes e pontos que a validação ajuda a fechar",
+        "subtitulo": "Reconhecer o que já funciona bem e explicitar onde a participação da liderança fecha o retrato",
+        "resumo": "A GA já possui práticas maduras que podem inspirar outras gerências — como controle de documentos vencidos (ISO 9001) no SIG, hub em nuvem de compliance, guardião com substituto e desenvolvimento próprio de painéis. Ao mesmo tempo, o levantamento revela onde o aprofundamento conjunto gera maior clareza.",
+        "destaques": [
+          "Ativos prontos para inspirar a AMS: controle ISO 9001 no SIG, Compliance Hub e guardião com substituto.",
+          "Pontos objetivos a aprofundar na validação: 0 de 7 indicadores medidos hoje, 3 processos com problema de passagem ainda sem descrição detalhada e definição conjunta do fluxo do Book IGSLA.",
+          "A validação pendente mostra na prática por que o envolvimento da liderança transforma levantamento inicial em diagnóstico sólido."
+        ],
+        "etiqueta_status": "Valorização de ativos + Pontos em validação"
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00011",
+          "EVD-00013",
+          "EVD-00014",
+          "EVD-00015",
+          "EVD-00016",
+          "EVD-00018",
+          "EVD-00019",
+          "EVD-00020",
+          "EVD-00045",
+          "EVD-00047"
+        ],
+        "fontes": [
+          "FNT-01",
+          "FNT-02"
+        ],
+        "tipo_evidencia": "EV-DIR",
+        "status_validacao": "VAL-2",
+        "regra_editorial": "DEC-21: nunca apresentar validação pendente como falha da GA; manter BP-GA-04 (D-05) fora de resultados comprovados."
+      }
+    },
+    {
+      "ordem": 5,
+      "slug": "oportunidades-e-replicacao",
+      "proposito": "A + B (Oportunidades transversais)",
+      "apresentacao": {
+        "titulo": "Oportunidades priorizadas e potencial de replicação entre gerências",
+        "subtitulo": "Três frentes complementares construídas a partir de evidências — sem propor software antes da hora",
+        "resumo": "O mapeamento evidencia oportunidades que beneficiam tanto a GA quanto as gerências que interagem com ela: medir a linha de base (habilitador), padronizar catálogo/metadados/validade (mais demonstrável) e pactuar o fluxo de consolidação entre áreas (hipótese transversal a medir).",
+        "destaques": [
+          "Habilitador: converter estimativas em medições reais e estruturar dicionário de indicadores.",
+          "Governança replicável: catálogo com metadados mínimos, guardião com substituto e farol de validade inspirado no controle ISO 9001 da GA.",
+          "Consolidação transversal: pactuar formatos de envio entre gerências e medir etapas antes de discutir automação."
+        ],
+        "etiqueta_status": "Propostas preliminares em análise"
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00015",
+          "EVD-00053",
+          "EVD-00054",
+          "EVD-00055",
+          "EVD-00056",
+          "EVD-00067",
+          "EVD-00068"
+        ],
+        "fontes": [
+          "FNT-01",
+          "FNT-02",
+          "FNT-08 (contexto P2)",
+          "FNT-10 (contexto P2)"
+        ],
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2",
+        "regra_editorial": "DEC-08: tecnologias apenas como caminhos ilustrativos; R7: sempre declarar origem P2/P3."
+      }
+    },
+    {
+      "ordem": 6,
+      "slug": "como-comprovar-valor",
+      "proposito": "A + B (Medição de benefícios)",
+      "apresentacao": {
+        "titulo": "Como comprovar valor sem prometer ganhos não medidos",
+        "subtitulo": "Medir o ponto de partida hoje para demonstrar resultados reais amanhã",
+        "resumo": "Em vez de projetar economias hipotéticas, o WS6 propõe uma régua transparente: definir fonte, período e critério de medição para tempo de localização, esforço de consolidação, retrabalho, autonomia de novos membros e atualidade documental.",
+        "destaques": [
+          "Nenhum benefício é quantificado antes de existir medição real.",
+          "Os 7 números atuais da GA são apresentados exclusivamente como estimativas declaradas.",
+          "Outras gerências também apontam indicadores 'a medir', reforçando a utilidade de uma ficha padrão."
+        ],
+        "etiqueta_status": "Estrutura de medição pronta · 0/7 medidos na GA"
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00020",
+          "EVD-00021",
+          "EVD-00022",
+          "EVD-00023",
+          "EVD-00024",
+          "EVD-00025",
+          "EVD-00026"
+        ],
+        "fontes": [
+          "FNT-01!A32:F38",
+          "FNT-04!4. Linha de base"
+        ],
+        "tipo_evidencia": "EV-EST",
+        "status_validacao": "VAL-2",
+        "regra_editorial": "Proibido simular percentuais de ganho ou ROI."
+      }
+    },
+    {
+      "ordem": 7,
+      "slug": "convite-as-liderancas",
+      "proposito": "B (Chamada à ação)",
+      "apresentacao": {
+        "titulo": "Convite às lideranças e próximos passos",
+        "subtitulo": "Participação enxuta para multiplicar boas práticas e eliminar gargalos entre áreas",
+        "resumo": "O sucesso do mapeamento depende menos de ferramentas e mais do engajamento objetivo das lideranças: fechar a validação da GA, participar do ciclo nas demais gerências e formalizar guardiões do conhecimento.",
+        "destaques": [
+          "GA Atendimento: sessão curta para concluir validação, detalhar passagens e compartilhar amostras.",
+          "Demais gerências: ~1h30 no ciclo completo (pré-entrevista, entrevista e validação) + indicação de guardião com substituto.",
+          "Retorno direto para cada área: visibilidade de dependências, troca de boas práticas e base objetiva para melhorias."
+        ],
+        "etiqueta_status": "Próximos passos propostos"
+      },
+      "camada_evidencias": {
+        "ids_evidencia": [
+          "EVD-00060",
+          "EVD-00061",
+          "EVD-00062",
+          "EVD-00063"
+        ],
+        "fontes": [
+          "FNT-02!Pendências",
+          "FNT-04!Instruções"
+        ],
+        "tipo_evidencia": "EV-PRO",
+        "status_validacao": "VAL-2",
+        "regra_editorial": "Esforço realista e tom colaborativo."
+      }
+    }
+  ]
+}
